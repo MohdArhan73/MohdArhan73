@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <!-- <img src="./assets/about-card.svg" width="100%" alt="About Me" /> -->
   <img src="./assets/about-card.svg" width="100%" alt="About Me" />
 </p>
 
