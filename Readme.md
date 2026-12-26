@@ -29,10 +29,12 @@
   </table>
 </div>
 
+
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=MohdArhan73&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=8b949e" alt="Arhan's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=MohdArhan73&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=8b949e&langs_count=6" alt="Top Languages" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=MohdArhan73&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=8b949e" alt="Arhan's GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohdArhan73&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=8b949e&langs_count=6" alt="Top Languages" width="48%" />
 </p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohdArhan73&hide_border=true&background=0d1117&ring=238636&fire=3fb950&currStreakLabel=3fb950&currStreakNum=3fb950&sideNums=3fb950&sideLabels=3fb950&dates=c9d1d9" alt="GitHub Streak" />
